@@ -1,1 +1,6 @@
-Welcome to the carousel-js wiki!
+# Carousel-js 
+- 캐러셀 슬라이더 구현
+- 2020.08.03 ~ 2020.08.07
+
+
+
